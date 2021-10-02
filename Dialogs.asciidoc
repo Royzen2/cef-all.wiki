@@ -28,6 +28,11 @@ button_exit и button_exit1 ( две нижние кнопки )
 
 Примеры:
 
+public OnGameModeInit()
+{
+     //подписываемся на событие dialog и передаем его в DialogResponse(player_id, const arg[])
+
+}
 public DialogResponse(player_id, const arg[])
 {
        new style, id, btn;
@@ -59,3 +64,11 @@ public OnPlayerSpawn(playerid)
 {
      cef_create_browser(playerid, 1, "url на диалог", false, true);
 }
+
+JS
+
+cef.emit('dialog', style, id, btn_click);
+
+Пример:
+cef.emit('dialog', 1, 0, 1);
+
