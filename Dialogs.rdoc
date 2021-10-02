@@ -7,7 +7,7 @@
 ### Функции
 
 
-`forward DialogResponse(player_id, const arg[]);
+forward DialogResponse(player_id, const arg[]);
 
 stock DialogShow(player_id, dialog_id, browser_id, style_id, name_dialog[], text[], max_button, button1[], button2[], button3[], button4[], button5[], button6[], button7[], button8[], button9[], button10[], button11[], button12[], button13[], button14[], button20[], button21[], button_exit[], button_exit1[]);
 
@@ -65,10 +65,12 @@ public OnPlayerSpawn(playerid)
      cef_create_browser(playerid, 1, "url на диалог", false, true);
 }
 
-JS
+JS:
+{
+     cef.emit('dialog', style, id, btn_click);
 
-cef.emit('dialog', style, id, btn_click);
+     Пример:
+     cef.emit('dialog', 1, 0, 1);
+}
 
-Пример:
-cef.emit('dialog', 1, 0, 1);`
 
