@@ -1,30 +1,30 @@
-### RU
+=  RU WIKI
 
-Для начала работы скачайте компонент dialogs.
-Затем установите CEF и закиньте в include dialog.inc
-
-
-### Функции
+* (1) Для начала работы скачайте компонент dialogs.
+* (2) Затем установите CEF и закиньте в include dialog.inc
 
 
-forward DialogResponse(player_id, const arg[]);
-
-stock DialogShow(player_id, dialog_id, browser_id, style_id, name_dialog[], text[], max_button, button1[], button2[], button3[], button4[], button5[], button6[], button7[], button8[], button9[], button10[], button11[], button12[], button13[], button14[], button20[], button21[], button_exit[], button_exit1[]);
+=  Функции:
 
 
-player_id - ID игрока которому будет показан диалог.
-dialog_id - ID диалога. 
-browser_id - ID браузера.
-style_id - стили диалогов(
-1 - DIALOG_LIST ( диалог с выбором кнопок )
-2 - DIALOG_MSG ( диалог с текстом )
-3 - DIALOG_INPUT ( диалог для ввода текста )
-)
-name_dialog - название диалога
-text - нужен только для DIALOG_MSG ( Если нет, то просто поставить "")
-max_button - количество кнопок ( Счет идет от 1 и до 22 )
-button1 и т.д - название кнопок ( Если кнопки не нужны , то "" )
-button_exit и button_exit1 ( две нижние кнопки )
+=== forward DialogResponse(player_id, const arg[]);
+
+=== stock DialogShow(player_id, dialog_id, browser_id, style_id, name_dialog[], text[], max_button, button1[], button2[], button3[], button4[], button5[], button6[], button7[], button8[], button9[], button10[], button11[], button12[], button13[], button14[], button20[], button21[], button_exit[], button_exit1[]);
+
+
+* (1) player_id - ID игрока которому будет показан диалог.
+* (2) dialog_id - ID диалога. 
+* (3) browser_id - ID браузера.
+* (4) style_id - стили диалогов(
+* (1) 1 - DIALOG_LIST ( диалог с выбором кнопок )
+* (2) 2 - DIALOG_MSG ( диалог с текстом )
+* (3) 3 - DIALOG_INPUT ( диалог для ввода текста )
+
+* (5) name_dialog - название диалога
+* (6) text - нужен только для DIALOG_MSG ( Если нет, то просто поставить "")
+* (7) max_button - количество кнопок ( Счет идет от 1 и до 22 )
+* (8) button1 и т.д - название кнопок ( Если кнопки не нужны , то "" )
+* (9) button_exit и button_exit1 ( две нижние кнопки )
 
 Примеры:
 
