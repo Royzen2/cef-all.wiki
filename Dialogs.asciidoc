@@ -1,7 +1,7 @@
 =  RU WIKI
 
-(1) Для начала работы скачайте компонент dialogs.
-(2) Затем установите CEF и закиньте в include dialog.inc
+Для начала работы скачайте компонент dialogs.
+Затем установите CEF и закиньте в include dialog.inc
 
 
 =  Функции:
@@ -26,15 +26,14 @@ max_button - количество кнопок ( Счет идет от 1 и д�
 button1 и т.д - название кнопок ( Если кнопки не нужны , то "" )
 button_exit и button_exit1 ( две нижние кнопки )
 
-Примеры:
+   Примеры:
 
-public OnGameModeInit()
-{
+   public OnGameModeInit()
+   {
      //подписываемся на событие dialog и передаем его в DialogResponse(player_id, const arg[])
-
-}
-public DialogResponse(player_id, const arg[])
-{
+   }
+   public DialogResponse(player_id, const arg[])
+   {
        new style, id, btn;
        sscanf(arg, "iii", style, id, btn);
        switch(style)
@@ -48,7 +47,6 @@ public DialogResponse(player_id, const arg[])
           }
           case 2:{     }
           case 3:{     }
-
        }
        if(id == 999)
        {
@@ -58,12 +56,11 @@ public DialogResponse(player_id, const arg[])
        {
            //btn exit
        }
-
-}
-public OnPlayerSpawn(playerid)
-{
+  }
+  public OnPlayerSpawn(playerid)
+  {
      cef_create_browser(playerid, 1, "url на диалог", false, true);
-}
+  }
 
 JS:
 
