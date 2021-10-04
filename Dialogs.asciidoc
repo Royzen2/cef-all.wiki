@@ -66,11 +66,11 @@ public OnPlayerSpawn(playerid)
 }
 
 JS:
-{
+
      cef.emit('dialog', style, id, btn_click);
 
      Пример:
      cef.emit('dialog', 1, 0, 1);
-}
+
 
 
